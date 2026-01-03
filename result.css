@@ -1,0 +1,138 @@
+*{
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body{
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.results-page{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.results-card{
+  width: 90%;
+  max-width: 1200px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.35);
+}
+
+/* TITLE */
+h1{
+  text-align: center;
+  color: #4f46e5;
+  margin-bottom: 30px;
+}
+
+/* =====================
+   WINNER CARD
+===================== */
+.winner-card{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 30px;
+  margin-bottom: 40px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #fde68a, #facc15);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.winner-info{
+  flex: 1;
+}
+
+.winner-info h2{
+  margin: 0;
+  font-size: 28px;
+  color: #111827;
+}
+
+.winner-info p{
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: #374151;
+}
+
+.winner-votes{
+  font-size: 36px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.winner-logo img{
+  width: 180px;
+  height: auto;
+  border-radius: 15px;
+  background: white;
+  padding: 10px;
+}
+
+/* =====================
+   TABLE
+===================== */
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th{
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  color: white;
+  padding: 16px;
+  font-size: 15px;
+}
+
+td{
+  padding: 14px;
+  text-align: center;
+  font-size: 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tr:hover{
+  background-color: #eef2ff;
+}
+
+.rank{
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.name{
+  font-weight: 600;
+  color: #111827;
+}
+
+.party-logo img{
+  width: 120px;
+  border-radius: 12px;
+  background: white;
+  padding: 6px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px){
+  .winner-card{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .winner-logo img{
+    width: 140px;
+  }
+}

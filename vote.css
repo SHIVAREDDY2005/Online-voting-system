@@ -1,0 +1,127 @@
+*{
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    width: 80%;
+    max-width: 1100px;
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align: center;
+    color: #6d28d9;
+    margin-bottom: 25px;
+}
+
+/* ===== TABLE ===== */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: whitesmoke;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+th{
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+}
+
+td{
+    padding: 14px;
+    text-align: center;
+    font-size: 15px;
+}
+
+tr:nth-child(even){
+    background-color: #f4f4f4;
+}
+
+tr:hover{
+    background-color: #e9e7ff;
+    transition: 0.2s ease;
+}
+
+/* ===== LOGO ===== */
+img{
+    width: 120px;
+    height: auto;
+    border-radius: 10px;
+    padding: 5px;
+    background: white;
+}
+
+/* ===== BUTTON ===== */
+button{
+    padding: 10px 24px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== RADIO (if used later) ===== */
+input[type="radio"]{
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border: 2px solid #555;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+input[type="radio"]:checked{
+    background-color: #22c55e;
+    border-color: #16a34a;
+}
+/* ===== VOTING END TIMER ===== */
+#vote-timer{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: rgba(0,0,0,0.85);
+    color: white;
+    padding: 14px 20px;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    z-index: 999;
+}
+
+#endCountdown{
+    font-size: 18px;
+    margin-left: 6px;
+    color: #22c55e;
+}
